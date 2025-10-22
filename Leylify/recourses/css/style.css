@@ -1,0 +1,62 @@
+.navbar {
+    background-color:burlywood;
+    position: fixed;
+    top: 0;
+    width: 100%;
+     
+}
+.navbar li {
+    display: inline-block;
+    padding: 0px 20px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: brown;
+}
+
+
+.banner {
+    background-color: bisque;
+    color:slategray;
+    margin-top: 50px;
+    text-align: center;
+    padding: 100px 0;
+}
+
+#small-leyla {
+    height: 150px;
+    width: 150px;
+    filter: drop-shadow(1px 1px 1px black);
+}
+
+.leyla-section {
+    padding: 20px 50px;
+}
+
+#leylagram {
+    color:brown;
+    font-size: 100px;
+}
+
+#greets ul{
+    list-style-type: none;
+}
+
+.avatar {
+    background-image: url('../images/bb65bdeab14fcb2e332edcdfae569465.jpg');
+    background-size: cover;
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    display: inline-block;
+    vertical-align: middle;
+    margin: 10px;
+}
+.bold {
+    font-weight: 900;
+}
+
+a.black {
+    color: black;
+}
